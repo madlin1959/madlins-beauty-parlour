@@ -1,0 +1,321 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book an Appointment | Madlin's Beauty Parlour</title>
+
+    <meta name="description"
+        content="Book your beauty appointment at Madlin's Beauty Parlour in Kakuma, Turkana County, Kenya.">
+
+    <meta name="theme-color" content="#E8B9C5">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Madlin's <span>Beauty Parlour</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="mobile-booking">
+                    <a href="booking.html" class="active">Book Now</a>
+                </li>
+            </ul>
+
+            <a href="booking.html" class="nav-button active desktop-booking">
+                Book Now
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BOOKING HERO -->
+        <section class="booking-hero">
+            <div class="container">
+
+                <p class="section-label">
+                    YOUR BEAUTY JOURNEY STARTS HERE
+                </p>
+
+                <h1>
+                    Book Your <span>Appointment</span>
+                </h1>
+
+                <p>
+                    Choose your preferred beauty service and
+                    send us your appointment request.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- BOOKING FORM -->
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="booking-intro">
+
+                    <p class="section-label">
+                        LET'S GET YOU READY
+                    </p>
+
+                    <h2>Make Your Booking</h2>
+
+                    <p>
+                        Complete the form below.
+                        Your booking request will be prepared
+                        for WhatsApp.
+                    </p>
+
+                </div>
+
+                <div class="booking-form-container">
+
+                    <form id="bookingForm">
+
+                        <!-- CUSTOMER NAME -->
+                        <div class="form-group">
+
+                            <label for="customerName">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="customerName"
+                                name="customerName"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- PHONE NUMBER -->
+                        <div class="form-group">
+
+                            <label for="customerPhone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="customerPhone"
+                                name="customerPhone"
+                                placeholder="Enter your phone number"
+                                autocomplete="tel"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- SERVICE SELECTION -->
+                        <div class="form-group">
+
+                            <label for="service">
+                                Select Beauty Service
+                            </label>
+
+                            <select
+                                id="service"
+                                name="service"
+                                required
+                            >
+
+                                <option value="">
+                                    Choose a service
+                                </option>
+
+                                <option value="Hair Braiding">
+                                    Hair Braiding
+                                </option>
+
+                                <option value="Hair Styling">
+                                    Hair Styling
+                                </option>
+
+                                <option value="Makeup">
+                                    Makeup
+                                </option>
+
+                                <option value="Manicure">
+                                    Manicure
+                                </option>
+
+                                <option value="Pedicure">
+                                    Pedicure
+                                </option>
+
+                                <option value="Nail Art">
+                                    Nail Art
+                                </option>
+
+                                <option value="Eyelash Extensions">
+                                    Eyelash Extensions
+                                </option>
+
+                                <option value="Eyebrow Shaping">
+                                    Eyebrow Shaping
+                                </option>
+
+                                <option value="Facials and Skincare">
+                                    Facials and Skincare
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- APPOINTMENT DATE -->
+                        <div class="form-group">
+
+                            <label for="appointmentDate">
+                                Preferred Appointment Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="appointmentDate"
+                                name="appointmentDate"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- APPOINTMENT TIME -->
+                        <div class="form-group">
+
+                            <label for="appointmentTime">
+                                Preferred Appointment Time
+                            </label>
+
+                            <input
+                                type="time"
+                                id="appointmentTime"
+                                name="appointmentTime"
+                                required
+                            >
+
+                        </div>
+
+                        <!-- ADDITIONAL MESSAGE -->
+                        <div class="form-group">
+
+                            <label for="bookingMessage">
+                                Additional Information
+                            </label>
+
+                            <textarea
+                                id="bookingMessage"
+                                name="bookingMessage"
+                                rows="5"
+                                placeholder="Tell us anything else we should know..."
+                            ></textarea>
+
+                        </div>
+
+                        <!-- SUBMIT BUTTON -->
+                        <button
+                            type="submit"
+                            class="primary-button"
+                        >
+                            Continue to WhatsApp
+                        </button>
+
+                    </form>
+
+                    <!-- BOOKING NOTICE -->
+                    <p class="booking-note">
+                        Your request will open in WhatsApp.
+                        Please wait for Madlin's Beauty Parlour
+                        to respond and confirm your appointment.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BOOKING CTA -->
+        <section class="booking-cta">
+            <div class="container">
+
+                <h2>
+                    Beauty • Elegance • Confidence
+                </h2>
+
+                <p>
+                    We look forward to hearing from you.
+                </p>
+
+                <a href="contact.html" class="primary-button">
+                    Contact Us
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <h2>Madlin's Beauty Parlour</h2>
+
+            <p>Beauty • Elegance • Confidence</p>
+
+            <p>Kakuma, Turkana County, Kenya</p>
+
+            <p>
+                <a href="tel:+254119032869">
+                    +254 119 032 869
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:madlinyussuf@gmail.com">
+                    madlinyussuf@gmail.com
+                </a>
+            </p>
+
+            <p class="copyright">
+                © 2026 Madlin's Beauty Parlour.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+```

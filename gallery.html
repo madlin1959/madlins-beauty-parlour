@@ -1,0 +1,228 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Madlin's Beauty Parlour</title>
+
+    <meta name="description"
+          content="Explore hair styling, braiding, makeup, nail art and skincare inspiration at Madlin's Beauty Parlour in Kakuma.">
+
+    <meta name="theme-color" content="#E8B9C5">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Madlin's <span>Beauty Parlour</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="mobile-booking">
+                    <a href="booking.html">Book Now</a>
+                </li>
+            </ul>
+
+            <a href="booking.html" class="nav-button desktop-booking">
+                Book Now
+            </a>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- GALLERY HERO -->
+        <section class="gallery-hero">
+            <div class="container">
+
+                <p class="section-label">OUR BEAUTY COLLECTION</p>
+
+                <h1>Beauty <span>Gallery</span></h1>
+
+                <p>
+                    Explore beauty, creativity and elegance.
+                    Find inspiration for your next look.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- GALLERY INTRODUCTION -->
+        <section class="section-padding">
+            <div class="container">
+
+                <div class="gallery-intro">
+
+                    <p class="section-label">A TOUCH OF ELEGANCE</p>
+
+                    <h2>Beauty In Every Detail</h2>
+
+                    <p>
+                        Every style tells a story. Discover inspiration
+                        for your next beauty experience at
+                        Madlin's Beauty Parlour.
+                    </p>
+
+                </div>
+
+                <!-- GALLERY GRID -->
+                <div class="gallery-grid">
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85"
+                            alt="Hair styling inspiration"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Hair Braiding</h3>
+                            <p>Beautiful hairstyles</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85"
+                            alt="Professional hair styling inspiration"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Hair Styling</h3>
+                            <p>Express your style</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85"
+                            alt="Makeup and beauty inspiration"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Makeup</h3>
+                            <p>Enhance your beauty</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85"
+                            alt="Creative nail art design"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Nail Art</h3>
+                            <p>Beautiful nail designs</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=85"
+                            alt="Elegant manicure inspiration"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Manicure</h3>
+                            <p>Elegant hand care</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=85"
+                            alt="Facial and skincare treatment inspiration"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <div class="gallery-overlay">
+                            <h3>Skincare</h3>
+                            <p>Beauty and care</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- GALLERY NOTE -->
+                <div class="gallery-note">
+                    <p>
+                        These photographs are beauty inspiration.
+                        We look forward to showcasing photographs
+                        of Madlin's actual work as they become available.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="gallery-cta">
+            <div class="container">
+
+                <h2>Ready For Your Beauty Transformation?</h2>
+
+                <p>
+                    Let us help you discover your elegance.
+                </p>
+
+                <a href="booking.html" class="primary-button">
+                    Book Your Appointment
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+
+            <h2>Madlin's Beauty Parlour</h2>
+
+            <p>Beauty • Elegance • Confidence</p>
+
+            <p>Kakuma, Turkana County, Kenya</p>
+
+            <p class="copyright">
+                © 2026 Madlin's Beauty Parlour.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+```
